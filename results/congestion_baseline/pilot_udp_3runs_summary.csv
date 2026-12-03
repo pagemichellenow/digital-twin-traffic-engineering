@@ -1,0 +1,4 @@
+mode,commit_at_s,convergence_s,decision_latency_s,forecast_mae,loss_D_pct,loss_F_pct,loss_total_pct,max_link_util,max_util_A1B1,max_util_A1F1,runs,sec_over_80,twin_convergence_s,twin_validation_s
+none,,,,,6.016,6.271,6.119,1.0153,1.0153,0.0001,3,40,,
+reactive,42.11,0.245,0.03,,0.0,0.0,0.0,1.0182,1.0182,0.7357,3,18,,
+predictive,30.1,0.244,8.02,0.0617,0.0,0.0,0.0,0.8337,0.8337,0.7362,3,8,0.339,6.121

@@ -1,0 +1,6 @@
+scenario,throughput_mbps,retransmits,ping_loss_pct,rtt_avg_ms,rtt_max_ms,tc_dropped
+10mbit,9.907,1,0,94.191,119.387,0
+1mbit,0.978,20,0,279.914,369.422,20
+50mbit,49.225,0,0,14.207,18.585,0
+5mbit,4.935,1,0,175.682,208.544,0
+none,34034.821,1,0,0.038,0.071,0

@@ -1,0 +1,31 @@
+
+name: live-wan
+
+topology:
+  nodes:
+    A1:
+      kind: frr
+      image: quay.io/frrouting/frr:containerlab-10.7.1
+    B1:
+      kind: frr
+      image: quay.io/frrouting/frr:containerlab-10.7.1
+    C1:
+      kind: frr
+      image: quay.io/frrouting/frr:containerlab-10.7.1
+    D1:
+      kind: frr
+      image: quay.io/frrouting/frr:containerlab-10.7.1
+    E1:
+      kind: frr
+      image: quay.io/frrouting/frr:containerlab-10.7.1
+    F1:
+      kind: frr
+      image: quay.io/frrouting/frr:containerlab-10.7.1
+
+  links:
+    - endpoints: ["A1:eth1", "B1:eth1"]
+    - endpoints: ["B1:eth2", "C1:eth1"]
+    - endpoints: ["C1:eth2", "D1:eth1"]
+    - endpoints: ["D1:eth2", "E1:eth1"]
+    - endpoints: ["E1:eth2", "F1:eth1"]
+    - endpoints: ["F1:eth2", "A1:eth2"]

@@ -1,0 +1,7 @@
+run,fail_at_s,restore_at_s,te_committed_before_fail,failover_to_B1_s,ping_outage_s,ping_loss_fault_window_pct,microloop_samples,microloop_duration_s_approx,blackhole_samples_during_fault,loss_F_fault_window_pct,loss_F_total_pct,d_retransmits,bgp_reestablish_after_restore_s,probe_samples
+run_1,45.0,55.0,True,0.19,0.25,1.33,0,0.0,1,0.147,0.053,12,24.87,779
+run_2,45.0,55.0,True,0.256,0.336,1.35,0,0.0,2,0.236,0.084,10,24.72,778
+run_3,45.0,55.0,True,0.18,0.27,1.35,0,0.0,1,0.162,0.058,11,24.72,779
+run_4,45.01,55.01,True,0.235,0.275,1.35,0,0.0,2,0.162,0.058,10,24.87,779
+run_5,45.0,55.0,True,0.179,0.329,1.35,0,0.0,1,0.118,0.042,12,24.8,772
+median,45.0,55.0,,0.19,0.275,1.35,0,0.0,1,0.162,0.058,11,24.8,779

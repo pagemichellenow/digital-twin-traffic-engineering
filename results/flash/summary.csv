@@ -1,0 +1,5 @@
+mode,commit_at_s,convergence_s,d_recv_mbps,d_retransmits,decision_latency_s,forecast_mae,loss_F_pct,loss_total_pct,max_link_util,max_util_A1B1,max_util_A1F1,runs,sec_any_link_over_80,sec_over_80,twin_convergence_s,twin_validation_s
+none,,,4.477,13,,,0.095,0.095,1.0278,1.0278,0.0001,5,45,45,,
+ecmp,,,5.002,26,,,0.07,0.07,1.0122,0.7339,1.0094,5,17,0,,
+reactive,27.11,0.256,5.003,11,0.03,,0.049,0.049,1.0078,1.0078,0.7369,5,3,3,,
+predictive,33.12,0.257,5.003,11,7.04,0.1355,0.049,0.049,1.0193,1.0193,0.7343,5,10,10,0.325,5.999

@@ -1,0 +1,11 @@
+{
+  "model": "DLinear-lite (trend + remainder, ridge least squares)",
+  "window_s": 10,
+  "horizon_s": 5,
+  "train_samples": 187520,
+  "test_samples": 46880,
+  "mae_dlinear": 0.0209,
+  "mae_persistence": 0.0225,
+  "mae_dlinear_rising": 0.0696,
+  "mae_persistence_rising": 0.0919
+}

@@ -1,0 +1,31 @@
+
+name: shadow-twin
+
+topology:
+  nodes:
+    A2:
+      kind: frr
+      image: quay.io/frrouting/frr:containerlab-10.7.1
+    B2:
+      kind: frr
+      image: quay.io/frrouting/frr:containerlab-10.7.1
+    C2:
+      kind: frr
+      image: quay.io/frrouting/frr:containerlab-10.7.1
+    D2:
+      kind: frr
+      image: quay.io/frrouting/frr:containerlab-10.7.1
+    E2:
+      kind: frr
+      image: quay.io/frrouting/frr:containerlab-10.7.1
+    F2:
+      kind: frr
+      image: quay.io/frrouting/frr:containerlab-10.7.1
+
+  links:
+    - endpoints: ["A2:eth1", "B2:eth1"]
+    - endpoints: ["B2:eth2", "C2:eth1"]
+    - endpoints: ["C2:eth2", "D2:eth1"]
+    - endpoints: ["D2:eth2", "E2:eth1"]
+    - endpoints: ["E2:eth2", "F2:eth1"]
+    - endpoints: ["F2:eth2", "A2:eth2"]
